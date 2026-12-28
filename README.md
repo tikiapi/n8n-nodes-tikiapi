@@ -1,4 +1,4 @@
-<!-- cover -->
+<p align="center"><a href="https://tikiapi.com"><img src="https://raw.githubusercontent.com/tikiapi/n8n-nodes-tikiapi/main/.github/assets/banner-light.webp" alt="TikiAPI node for n8n: cheaper video generation in every workflow" width="100%"></a></p>
 
 # n8n-nodes-tikiapi
 
